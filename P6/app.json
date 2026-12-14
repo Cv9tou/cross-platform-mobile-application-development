@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Weather Cities",
+    "slug": "weather-cities-p6",
+    "version": "1.0.0",
+    "scheme": "weathercities",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "ua.duan.weathercamera",
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Дозвольте доступ до камери, щоб сфотографувати погоду.",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
